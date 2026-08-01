@@ -1,0 +1,14 @@
+.labContainer {
+    display: flex;
+    flex-direction: column;
+
+    gap: 32px;
+
+    padding: 32px 32px 32px 32px;
+}
+
+.controllAndResultBox {
+    display: flex;
+
+    gap: 32px;
+}

@@ -1,0 +1,51 @@
+.checkboxWrapper {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+}
+
+.checkbox {
+    appearance: none;
+    position: relative;
+
+    height: 20px;
+    width: 36px;
+    background-color: #bbbbbb4a;
+    border-radius: 72px;
+    border-style: none;
+
+    transition: all .1s ease-out;
+    &::after {
+        position: absolute;
+        content: '';
+        width: 14px;
+        height: 14px;
+
+        border-radius: 50%;
+        left: 3px;
+        top: 3px;
+
+        background-color: #fff;
+
+        transition: all .1s ease-out;
+    }
+
+    &:checked {
+        background-color: #6eefc8;
+        box-shadow: 0 0 6px #6eefc8;
+
+
+        &::after {
+            left: 19px;
+        }
+    }
+}
+
+.label {
+    font-family: 'Google Sans', sans-serif;
+    font-size: 16px;
+    color: #fff;
+
+    pointer-events: none;
+}

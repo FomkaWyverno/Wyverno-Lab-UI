@@ -1,0 +1,74 @@
+@use "../../styles/colors" as colors;
+@use "../../styles/variables" as vars;
+
+.audioFrame {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    max-height: 360px;
+
+    gap: 16px;
+    padding: 16px 16px 32px;
+
+    border-radius: 16px;
+    border: 1px solid colors.$border-frame;
+
+    background-color: colors.$background-frame;
+}
+
+.title {
+    color: #fff;
+    font-weight: bold;
+    font-size: 18px;
+
+    font-family: 'Google Sans', sans-serif;
+}
+
+.headerBox {
+    display: flex;
+    justify-content: space-between;
+}
+
+.resetButton {
+    color: #7d7d7d;
+    border: 2px solid #818181;
+    border-radius: 8px;
+
+    background-color: #434d5100;
+
+    margin-right: 8px;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+    &:hover {
+        border-color: #fff;
+        color: #fff;
+    }
+
+    &:active {
+        transform: translate(1px, 3px);
+    }
+}
+
+.box {
+    display: flex;
+    flex: 1;
+    min-width: 360px;
+    min-height: 130px;
+    background-color: #0d141a;
+    border-radius: 16px;
+
+    border: 1px solid #474747;
+}
+
+.emptyTextBox {
+    display: flex;
+    flex: 1;
+
+    align-items: center;
+    justify-content: center;
+}

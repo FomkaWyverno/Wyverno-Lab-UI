@@ -1,0 +1,69 @@
+@use "../../styles/colors" as colors;
+@use "../../styles/variables" as vars;
+
+.labPanel {
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+
+    width: fit-content;
+
+    min-height: 220px;
+
+    justify-content: space-between;
+}
+
+.panelCheckbox {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    width: fit-content;
+
+    border: 1px solid colors.$border-frame;
+    border-radius: 16px;
+    background-color: colors.$background-frame;
+
+    padding: 16px 16px 16px 16px;
+}
+
+.settingsText {
+    font-family: 'Google Sans', sans-serif;
+    font-size: 16px;
+    color: #fff;
+
+    text-align: center;
+
+    padding-bottom: 4px;
+    border-bottom: 2px solid colors.$border-frame;
+}
+
+.button {
+    font-family: 'Google Sans', sans-serif;
+    font-size: 18px;
+    padding: 8px 16px 8px 16px;
+
+    background-color: #3a3a3a;
+    color: #969696;
+
+    border: none;
+    border-radius: 16px;
+    border: solid 1px #9b9b9b;
+    cursor: not-allowed;
+    user-select: none;
+
+    transition: transform 0.1s ease;
+}
+
+.buttonAllow {
+    color: #fff;
+    border: solid 1px colors.$mint;
+    background-color: rgba(202, 255, 234, 0.1);
+
+    &:active {
+        transform: translate(1px, 3px);
+    }
+
+    cursor: pointer;
+}
